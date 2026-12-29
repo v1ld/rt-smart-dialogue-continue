@@ -5,7 +5,7 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>RTSmartContinue</AssemblyName>
     <RootNamespace>RTSmartContinue</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Deterministic>true</Deterministic>
     <DebugType>none</DebugType>
     <ImplicitUsings>disable</ImplicitUsings>

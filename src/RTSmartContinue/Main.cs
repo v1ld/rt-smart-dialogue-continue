@@ -129,8 +129,9 @@ namespace RTSmartContinue
                 Settings.MarkAlwaysVisible = false;
             }
             GUILayout.BeginHorizontal();
-            GUILayout.Label(" In both: no line can be selected in the first "
-                + Settings.GuardSeconds.ToString("0.0") + " s after the choices appear, against a stray press.", GUILayout.Width(700));
+            GUILayout.Label(" In both: ignore selection for " + Settings.GuardSeconds.ToString("0.0")
+                + " seconds after the choices appear, to prevent stray presses.", GUILayout.ExpandWidth(false));
+            GUILayout.Space(12f);
             Settings.GuardSeconds = Mathf.Round(GUILayout.HorizontalSlider(Settings.GuardSeconds, 0f, 3f, GUILayout.Width(200)) * 10f) / 10f;
             GUILayout.EndHorizontal();
 
