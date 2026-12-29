@@ -1,0 +1,9 @@
+{
+  "Id": "RTSmartContinue",
+  "DisplayName": "Smart Dialogue Continue",
+  "Author": "v1ld",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.22.15",
+  "AssemblyName": "RTSmartContinue.dll",
+  "EntryMethod": "RTSmartContinue.Main.Load"
+}
